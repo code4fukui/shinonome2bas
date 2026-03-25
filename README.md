@@ -1,34 +1,21 @@
 # shinonome2bas
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-This project provides a JavaScript class to load and use the Shinonome font, and an example HTML page that demonstrates its usage.
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
 
-## Demo
-The [example HTML page](https://code4fukui.github.io/shinonome2bas/) allows you to preview the Shinonome font and generate BAS code for the IchigoJam system.
+**Live demo**: https://code4fukui.github.io/shinonome2bas/
 
-## Features
-- Loads the Shinonome font from a remote URL
-- Provides a `ShinonomeFont` class to access the font's character bitmaps
-- Includes an example HTML page that demonstrates the font usage
+## Technology Stack
 
-## Requirements
-- A modern web browser that supports the Fetch API
 
-## Usage
-To use the Shinonome font in your own project, follow these steps:
+## Installation & Setup
 
-1. Import the `ShinonomeFont` class from the `ShinonomeFont.js` file.
-2. Call the `create()` method to load the font of a specific size and font family.
-3. Use the `getBitPattern()` method to retrieve the bitmap pattern for a character.
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/shinonome2bas/
 
-Here's an example:
+## Contributing
 
-```javascript
-import { ShinonomeFont } from "./ShinonomeFont.js";
-
-const font = await ShinonomeFont.create(16, "kanjic");
-const bitPattern = font.getBitPattern("福");
-```
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
